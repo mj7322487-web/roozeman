@@ -1,1 +1,4 @@
-<resources><color name="app_bg">#080E19</color><color name="app_green">#32DFA2</color></resources>
+<resources>
+    <color name="app_bg">#080A16</color>
+    <color name="app_green">#31E6D0</color>
+</resources>
